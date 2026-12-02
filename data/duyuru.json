@@ -23,19 +23,19 @@
       "text": "OSB Mesleki ve Teknik Koleji öğrencilerimiz, 14-15 Kasım 2026 tarihlerinde Van’da düzenlenen NASA Space Apps Challenge etkinliğine katılarak bilim, teknoloji ve inovasyon alanında önemli bir deneyim kazandı.\n\nDünyanın farklı noktalarından katılımcıları bir araya getiren bu uluslararası etkinlikte öğrencilerimiz, ekip çalışmasıyla projeler geliştirerek bilgi ve becerilerini ortaya koydu. Etkinlik kapsamında öğrencilerimiz, yapay zekâ destekli ASTRA-MED AI projelerini tanıtarak çalışmalarını jüri ve katılımcılarla paylaştı.\n\nİki gün boyunca süren etkinlikte öğrencilerimiz; araştırma, problem çözme, yazılım geliştirme, yaratıcı düşünme ve takım çalışması konularında kendilerini geliştirme fırsatı buldu.\n\nÖğrencilerimizin bilim ve teknolojiye olan ilgisini artıran, üretme ve geliştirme heyecanlarını destekleyen bu değerli organizasyonda emeği geçen öğrencilerimizi ve öğretmenlerimizi tebrik ediyor, başarılarının devamını diliyoruz.\n\nOSB Mesleki ve Teknik Koleji olarak geleceğin teknolojilerini üreten, araştıran ve geliştiren gençler yetiştirmeye devam ediyoruz."
     },
     {
-      "type": "gallery",
-      "items": [
-        "/images/WhatsApp Image 2026-11-20 at 21.41.30.jpeg",
-        "/images/WhatsApp Image 2026-11-20 at 21.41.30 (1).jpeg"
-      ]
-    },
-    {
       "type": "h2",
       "text": "Farklı Branşlar, Ortak Hedef: Başarı!"
     },
     {
       "type": "p",
       "text": "Akademik başarılarımızın yanı sıra sporun farklı branşlarında elde ettiğimiz derecelerle de gurur duyuyoruz. Öğrencilerimizin azmi, öğretmenlerimizin desteği ve takım ruhumuzla başarılarımızı her alanda büyütmeye devam ediyoruz"
+    },
+    {
+      "type": "gallery",
+      "items": [
+        "/images/WhatsApp Image 2026-11-20 at 21.41.30.jpeg",
+        "/images/WhatsApp Image 2026-11-20 at 21.41.30 (1).jpeg"
+      ]
     },
     {
       "type": "p",
@@ -54,14 +54,6 @@
       "text": "OKUL AİLE BİRLİĞİ GENEL KURUL TOPLANTISI VE SINIF VELİ TOPLANTILARI YAPILACAK"
     },
     {
-      "type": "p",
-      "text": "OKUL AİLE BİRLİĞİ GENEL KURUL TOPLANTISI VE SINIF VELİ TOPLANTILARI\n\n🏫 Özel Van OSB Mesleki ve Teknik Koleji\n\n2026-2027 Eğitim Öğretim Yılı 1. Dönem kapsamında, Okul Aile Birliği Genel Kurul Toplantısı ve Sınıf Veli Toplantıları gerçekleştirilecektir.\n\nÖğrencilerimizin akademik başarılarının artırılması, eğitim süreçlerinin değerlendirilmesi ve okul-aile iş birliğinin güçlendirilmesi amacıyla düzenlenecek toplantımızda siz değerli velilerimizle bir araya gelmekten mutluluk duyacağız.\n\n📅 Tarih: 31 Ekim 2026 Cumartesi\n🕥 Saat: 10.30\n📍 Yer: Özel Van OSB Mesleki ve Teknik Koleji\n\nGeleceğimizin teminatı olan öğrencilerimizin eğitim yolculuğunda okul ve aile arasındaki güçlü iletişimin önemine inanıyor, tüm velilerimizi toplantımıza davet ediyoruz.\n\nKatılımınız ve desteğiniz için teşekkür ederiz."
-    },
-    {
-      "type": "image",
-      "src": "/images/111.jpeg"
-    },
-    {
       "type": "gallery",
       "items": [
         "/images/WhatsApp Image 2026-12-02 at 22.19.15 (2).jpeg",
@@ -70,6 +62,14 @@
         "/images/WhatsApp Image 2026-12-02 at 22.19.15 (1).jpeg",
         "/images/WhatsApp Image 2026-12-02 at 22.19.14.jpeg"
       ]
+    },
+    {
+      "type": "p",
+      "text": "OKUL AİLE BİRLİĞİ GENEL KURUL TOPLANTISI VE SINIF VELİ TOPLANTILARI\n\n🏫 Özel Van OSB Mesleki ve Teknik Koleji\n\n2026-2027 Eğitim Öğretim Yılı 1. Dönem kapsamında, Okul Aile Birliği Genel Kurul Toplantısı ve Sınıf Veli Toplantıları gerçekleştirilecektir.\n\nÖğrencilerimizin akademik başarılarının artırılması, eğitim süreçlerinin değerlendirilmesi ve okul-aile iş birliğinin güçlendirilmesi amacıyla düzenlenecek toplantımızda siz değerli velilerimizle bir araya gelmekten mutluluk duyacağız.\n\n📅 Tarih: 31 Ekim 2026 Cumartesi\n🕥 Saat: 10.30\n📍 Yer: Özel Van OSB Mesleki ve Teknik Koleji\n\nGeleceğimizin teminatı olan öğrencilerimizin eğitim yolculuğunda okul ve aile arasındaki güçlü iletişimin önemine inanıyor, tüm velilerimizi toplantımıza davet ediyoruz.\n\nKatılımınız ve desteğiniz için teşekkür ederiz."
+    },
+    {
+      "type": "image",
+      "src": "/images/111.jpeg"
     }
   ]
 }
