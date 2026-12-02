@@ -70,6 +70,18 @@
     {
       "type": "image",
       "src": "/images/111.jpeg"
+    },
+    {
+      "type": "h2",
+      "text": "Farklılıklarımız Engel Değil, Birlikteliğimiz Gücümüzdür!"
+    },
+    {
+      "type": "p",
+      "text": "      3 ARALIK DÜNYA ENGELLİLER GÜNÜ\nEngelleri aşmanın yolu; sevgi, anlayış, empati ve dayanışmadan geçer.\nUnutmayalım ki herkes için eşit, erişilebilir ve engelsiz bir yaşam mümkündür. Önemli olan farklılıkları görmek değil, gönüllerdeki engelleri kaldırmaktır."
+    },
+    {
+      "type": "image",
+      "src": "/images/555555.jpeg"
     }
   ]
 }
