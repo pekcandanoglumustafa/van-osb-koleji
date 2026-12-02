@@ -8,11 +8,11 @@
   "blocks": [
     {
       "type": "lead",
-      "text": "EKİM AYI YEMEK LİSTESİ"
+      "text": "ARALIK AYI YEMEK LİSTESİ"
     },
     {
       "type": "image",
-      "src": "/images/site/YEMEK LİSTESİ.jpeg"
+      "src": "/images/yemek .jpeg"
     }
   ]
 }
